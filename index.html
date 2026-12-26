@@ -5,22 +5,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Don Diego Lounge | Grill, Bar &amp; Restaurant in Embu</title>
 <meta name="description" content="Grill, bar and restaurant in Gakwegori, Embu, along the Embu-Meru Highway.">
+<meta property="og:title" content="The Don Diego Lounge, Embu">
+<meta property="og:description" content="Karibu. Grill, bar and restaurant along the Embu-Meru Highway.">
 <link rel="icon" href="assets/images/logo.png">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Mulish:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Mulish:wght@400;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <header class="hero" id="top">
   <video id="bg" muted loop playsinline poster="assets/video/poster.jpg" aria-hidden="true"></video>
-  <h1><img src="assets/images/logo.webp" width="633" height="664" alt="The Don Diego Lounge: Grill, Bar and Restaurant"></h1>
-  <nav aria-label="Main menu">
-    <a href="#food">Food &amp; Drinks</a>
-    <a href="#events">Events</a>
-    <a href="#gallery">Gallery</a>
-    <a href="#find">Find Us</a>
-  </nav>
+  <div class="intro">
+    <h1><img src="assets/images/logo.webp" width="633" height="664" alt="The Don Diego Lounge: Grill, Bar and Restaurant"></h1>
+    <p class="karibu">Karibu. Pull up a chair.</p>
+    <p>Grill, bar and restaurant in G-Town, Gakwegori.</p>
+    <div class="actions">
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=The+Don+Diego+Lounge+Gakwegori+Embu" target="_blank" rel="noopener">Get directions</a>
+      <a class="btn ghost" href="#food">See food and drinks</a>
+    </div>
+  </div>
 </header>
-<main class="carpet">
+<nav aria-label="Main menu">
+  <a href="#food">Food &amp; Drinks</a>
+  <a href="#events">Events</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#find">Find Us</a>
+</nav>
+<main>
+  <section class="carpet">
+    <div>
+      <h2>You’re welcome here</h2>
+      <p>Sit down to nyama choma and a cold drink, and stay when the music picks up.</p>
+    </div>
+  </section>
   <section id="food">
     <h2>Food &amp; Drinks</h2>
     <h3>From the grill</h3>
@@ -30,21 +46,21 @@
   </section>
   <section id="events">
     <h2>Events</h2>
-    <p class="card">Upcoming nights will be posted here.</p>
+    <div class="split">
+      <img src="assets/images/gallery/dj.jpg" alt="A DJ playing at the lounge" loading="lazy">
+      <p>Upcoming nights will be posted here.</p>
+    </div>
   </section>
   <section id="gallery">
     <h2>Gallery</h2>
-    <div class="grid" data-folder="gallery"></div>
+    <div class="grid photos" data-folder="gallery"></div>
   </section>
   <section id="find">
     <h2>Find Us</h2>
-    <div class="card">
-      <p>G-Town, Gakwegori, along the Embu-Meru Highway.</p>
-      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=The+Don+Diego+Lounge+Gakwegori+Embu" target="_blank" rel="noopener">Open in Google Maps</a>
-    </div>
+    <p>G-Town, Gakwegori, along the Embu-Meru Highway.</p>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=The+Don+Diego+Lounge+Gakwegori+Embu" target="_blank" rel="noopener">Open in Google Maps</a>
   </section>
 </main>
-<a class="top" href="#top" hidden>Menu</a>
 <footer>The Don Diego Lounge, Embu</footer>
 <script src="js/main.js"></script>
 </body>
