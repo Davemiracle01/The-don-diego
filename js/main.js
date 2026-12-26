@@ -1,14 +1,20 @@
 // Save each photo in assets/images/<folder>/ using exactly these names (all lowercase, .jpg)
 const photos = {
   food: ['nyama-choma.jpg', 'chicken-choma.jpg', 'pork-ribs.jpg', 'chips.jpg', 'kachumbari.jpg'],
-  drinks: ['tusker.jpg', 'white-cap.jpg', 'gilbeys-gin.jpg', 'johnnie-walker.jpg', 'cocktails.jpg'],
-  gallery: ['outside.jpg', 'bar.jpg', 'seating.jpg', 'night.jpg']
+  drinks: ['cocktails.jpg', 'tusker.jpg', 'white-cap.jpg', 'gilbeys-gin.jpg', 'johnnie-walker.jpg'],
+  gallery: ['night.jpg', 'outside.jpg', 'crowd.jpg', 'seating.jpg', 'bar.jpg']
+};
+// Captions (or photo descriptions) that differ from the file name
+const names = {
+  'tusker.jpg': 'Tusker Cider', 'gilbeys-gin.jpg': 'Gilbey’s Gin', 'johnnie-walker.jpg': 'Johnnie Walker Black Label',
+  'night.jpg': 'The lit Don Diego Lounge sign at night', 'outside.jpg': 'Outside the lounge at night',
+  'crowd.jpg': 'A full house at the lounge', 'seating.jpg': 'The seating area', 'bar.jpg': 'The bar'
 };
 
 document.querySelectorAll('.grid').forEach(grid => {
   const folder = grid.dataset.folder;
   photos[folder].forEach(file => {
-    const name = file.replace(/\.\w+$/, '').replace(/-/g, ' ');
+    const name = names[file] || file.replace(/\.\w+$/, '').replace(/-/g, ' ');
     const fig = document.createElement('figure');
     fig.innerHTML = `<img src="assets/images/${folder}/${file}" alt="${name}" loading="lazy">` +
       (folder === 'gallery' ? '' : `<figcaption>${name}</figcaption>`);
@@ -31,8 +37,3 @@ if (!saveData && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   video.src = 'assets/video/bg.mp4';
   video.play().catch(() => {});
 }
-
-// "Menu" button appears once the first screen is scrolled away
-const topLink = document.querySelector('.top');
-new IntersectionObserver(([e]) => { topLink.hidden = e.intersectionRatio >= .1; }, { threshold: .1 })
-  .observe(document.querySelector('.hero'));
